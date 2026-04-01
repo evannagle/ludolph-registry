@@ -1,0 +1,7 @@
+{
+  "name": "Meeting Prep",
+  "description": "Before a meeting, Lu pulls calendar details and related vault notes.",
+  "mcps": ["google-workspace"],
+  "schedule": "on demand",
+  "setup": "Before a meeting, tell Lu: prep me for my 11:00 meeting."
+}

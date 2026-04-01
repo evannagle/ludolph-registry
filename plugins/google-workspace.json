@@ -1,0 +1,7 @@
+{
+  "name": "google-workspace",
+  "description": "Gmail and Google Calendar integration",
+  "package": "mcp-google-workspace",
+  "runtime": "uvx",
+  "env_vars": ["GOOGLE_WORKSPACE_CREDENTIALS"]
+}

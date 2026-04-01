@@ -1,0 +1,7 @@
+{
+  "name": "Weekly Review",
+  "description": "Friday afternoon summary of vault changes, completed tasks, and open items.",
+  "mcps": [],
+  "schedule": "Friday at 4:00 PM",
+  "setup": "Tell Lu: create a weekly review that runs Friday at 4 PM. Summarize files modified this week, tasks completed, and tasks still open."
+}

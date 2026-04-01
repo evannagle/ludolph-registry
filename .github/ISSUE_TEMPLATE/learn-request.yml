@@ -1,0 +1,35 @@
+name: Learn Request
+description: Request to learn about a topic from someone's vault
+labels: ["learn-request"]
+body:
+  - type: input
+    id: vault-owner
+    attributes:
+      label: Vault Owner
+      description: GitHub username of the vault you want to learn from
+      placeholder: "@username"
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: What do you want to learn about?
+      placeholder: "e.g., Rust async patterns"
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Preferred Privacy Tier
+      options:
+        - "Tier 1 (metadata only)"
+        - "Tier 2 (structure, no full text)"
+        - "Tier 3 (full text)"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why are you interested in this topic? This helps the vault owner decide whether to share.

@@ -1,0 +1,46 @@
+name: Build Index
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate index.json
+        run: |
+          python3 -c "
+          import json, os
+          from pathlib import Path
+
+          index = {'vaults': [], 'plugins': [], 'jetpacks': []}
+
+          for d in ['vaults', 'plugins', 'jetpacks']:
+              key = d
+              p = Path(d)
+              if p.exists():
+                  for f in sorted(p.glob('*.json')):
+                      try:
+                          data = json.loads(f.read_text())
+                          index[key].append(data)
+                      except Exception as e:
+                          print(f'Warning: {f}: {e}')
+
+          Path('index.json').write_text(json.dumps(index, indent=2))
+          print(f'Generated index.json: {len(index[\"vaults\"])} vaults, {len(index[\"plugins\"])} plugins, {len(index[\"jetpacks\"])} jetpacks')
+          "
+
+      - name: Commit index.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git diff --staged --quiet || git commit -m "chore: rebuild index.json"
+          git push

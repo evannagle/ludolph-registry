@@ -1,0 +1,7 @@
+{
+  "name": "slack",
+  "description": "Read and send Slack messages",
+  "package": "@modelcontextprotocol/server-slack",
+  "runtime": "npx",
+  "env_vars": ["SLACK_BOT_TOKEN", "SLACK_TEAM_ID"]
+}

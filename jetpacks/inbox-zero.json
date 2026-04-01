@@ -1,0 +1,7 @@
+{
+  "name": "Inbox Zero Assist",
+  "description": "Daily email triage categorized by action required, FYI, and skip.",
+  "mcps": ["google-workspace"],
+  "schedule": "daily at 7:30 AM",
+  "setup": "Tell Lu: every morning at 7:30, check my unread email and categorize as action required, FYI, or skip. Only show action required in full."
+}

@@ -1,0 +1,7 @@
+{
+  "name": "github",
+  "description": "GitHub issues and PRs",
+  "package": "@modelcontextprotocol/server-github",
+  "runtime": "npx",
+  "env_vars": ["GITHUB_TOKEN"]
+}

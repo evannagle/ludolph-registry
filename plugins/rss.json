@@ -1,0 +1,7 @@
+{
+  "name": "rss",
+  "description": "RSS/Atom feed reader and article extraction",
+  "package": "rss-reader-mcp",
+  "runtime": "npx",
+  "env_vars": []
+}

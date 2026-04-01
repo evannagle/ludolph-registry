@@ -1,0 +1,7 @@
+{
+  "name": "Morning Brief",
+  "description": "Daily digest of email, Slack, calendar, vault tasks, and news delivered via Telegram every morning.",
+  "mcps": ["google-workspace", "slack", "rss"],
+  "schedule": "weekdays at 7:00 AM",
+  "setup": "Tell Lu: create a morning brief schedule that runs at 7:00 AM every weekday. Pull from email, calendar, Slack, and vault tasks."
+}
